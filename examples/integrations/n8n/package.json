@@ -51,8 +51,8 @@
   },
   "devDependencies": {
     "@types/node": "^20.15.0",
-    "@typescript-eslint/parser": "^7.18.0",
-    "eslint": "^8.57.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-n8n-nodes-base": "^1.16.3",
     "gulp": "^5.0.0",
     "n8n-workflow": "*",
